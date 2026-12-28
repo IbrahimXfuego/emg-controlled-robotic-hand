@@ -1,0 +1,7 @@
+object,period,acquired,lost,held,released,correct_cycle,cycles
+cylinder,older,9,0,9,9,9,10
+cylinder,recent,10,0,10,10,10,10
+cube,older,9,0,9,9,9,10
+cube,recent,10,0,10,10,10,10
+ball,older,9,0,9,9,9,10
+ball,recent,10,0,10,10,10,10

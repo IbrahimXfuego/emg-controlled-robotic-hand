@@ -1,0 +1,11 @@
+method,period,n,raw,correct,executed,wrong_changes,false_thumbs,close,open,point,rest
+Centered,older,40,37,37,37,2,0,9,9,9,10
+Centered,recent,40,40,40,40,0,0,10,10,10,10
+Continuous,older,40,36,37,36,7,0,9,9,9,10
+Continuous,recent,40,38,40,37,9,0,10,10,10,10
+Trigger 1.9 s,older,40,33,33,33,4,2,8,7,8,10
+Trigger 1.9 s,recent,40,37,37,37,2,0,8,9,10,10
+Trigger 2.2 s,older,40,33,33,23,5,2,8,7,8,10
+Trigger 2.2 s,recent,40,40,40,37,0,0,10,10,10,10
+Hybrid,older,40,36,33,33,5,2,8,7,8,10
+Hybrid,recent,40,38,38,38,2,0,8,10,10,10

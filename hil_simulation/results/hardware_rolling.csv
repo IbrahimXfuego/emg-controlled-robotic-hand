@@ -1,0 +1,3 @@
+period,updates,trials,executed,wrong_raw,wrong_cmd,motion_ms,rtt_ms,compute_us,transport_ms,deadline_misses,agreement,raw_hits,raw_hold_pct,raw_first_ms,raw_ever,command_hits,command_hold_pct,command_first_ms,command_ever
+older,5341,50,40,21,16,12.5,27.646,9694.0,17.453,,5341,42,54.09,1427.467,44,41,49.9,1568.75,42
+recent,5407,50,42,30,21,12.5,27.651,9651.0,17.675,,5407,43,59.09,1313.138,47,45,54.33,1508.854,46

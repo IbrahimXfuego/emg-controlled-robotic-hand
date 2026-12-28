@@ -1,0 +1,11 @@
+object,command,contacts,displacement_mm,retained
+box,close,5,10.66,1
+box,open,0,70.67,0
+box,point,4,11.58,1
+box,rest,0,70.67,0
+box,thumbs_up,0,75.7,0
+ball,close,4,11.98,1
+ball,open,0,74.67,0
+ball,point,0,106.61,0
+ball,rest,0,74.67,0
+ball,thumbs_up,0,136.47,0

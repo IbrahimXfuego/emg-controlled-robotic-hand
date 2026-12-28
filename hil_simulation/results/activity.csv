@@ -1,0 +1,11 @@
+method,period,packets,correct,executed,wrong_changes,first_ms,close,open,point,rest,thumbs_up
+Centered,older,60,40,40,8,2631.83,9,9,9,10,3
+Centered,recent,60,47,47,3,2648.982,10,10,10,10,7
+Continuous,older,5341,41,40,16,1568.75,9,9,9,10,4
+Continuous,recent,5407,45,42,21,1508.854,10,10,10,10,5
+Trigger 1.9 s,older,46,37,37,11,2311.444,8,7,8,10,4
+Trigger 1.9 s,recent,50,40,40,7,2085.982,8,9,10,10,3
+Trigger 2.2 s,older,46,37,25,12,2610.789,8,7,8,10,4
+Trigger 2.2 s,recent,50,43,40,6,2405.14,10,10,10,10,3
+Hybrid,older,1892,37,37,12,2009.997,8,7,8,10,4
+Hybrid,recent,1556,41,41,9,1767.271,8,10,10,10,3

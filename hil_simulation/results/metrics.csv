@@ -1,0 +1,7 @@
+policy,period,updates,end_correct,executed,hold_pct,wrong_changes,wrong_motion,first_ms,ever,paired_delay_ms,paired_n,motion_ms,reference_matches,archived_esp_matches,box_close_retained,ball_close_retained
+centered,older,60,40,40,80.0,8,8,2604.0,40,0.0,40,12.5,50,,9,9
+centered,recent,60,47,47,94.0,3,3,2618.0,47,0.0,47,12.5,50,50,10,10
+instant,older,5341,42,40,54.09,20,20,1398.0,44,0.0,44,12.5,50,,9,9
+instant,recent,5407,43,41,59.09,30,30,1284.0,47,0.0,47,12.5,50,,9,9
+confirmed,older,5341,41,40,49.9,15,15,1538.0,42,200.0,42,12.5,50,,9,9
+confirmed,recent,5407,45,42,54.46,21,21,1479.0,46,200.0,46,12.5,50,,10,10
