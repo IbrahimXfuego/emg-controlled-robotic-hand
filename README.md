@@ -1,5 +1,16 @@
 # EMG-controlled robotic hand
 
+## 100% confirmed commands on the recent four-gesture subset
+
+**40/40** final commands matched the prompt after three consecutive predictions. Rest, Open, Close and Point each scored 10/10. The unconfirmed predictions scored 38/40, and the simulated hand completed 37/40 poses. Nine incorrect command changes occurred during those holds.
+
+| Continuous replay | Older | Recent | Combined |
+|---|---:|---:|---:|
+| Four-gesture final commands | 37/40 | **40/40** | **77/80 (96.25%)** |
+| All five gestures | 41/50 | 45/50 | 86/100 |
+
+[See the counts](hil_simulation/results/four.csv). This retrospective analysis excluded Thumbs-up prompts after reviewing results. The unchanged five-class model could still predict Thumbs-up. The recordings came from one person and were previously evaluated.
+
 **In progress** · ESP32-S3 hardware-in-the-loop replay verified · InMoov hand printed · physical actuation pending
 
 I built this project to find out what happens between recognizing a gesture and actually moving a hand. A physical ESP32-S3 classifies recorded muscle signals. The host translates those predictions into joint targets for an original 15-joint PyBullet hand.
@@ -7,6 +18,12 @@ I built this project to find out what happens between recognizing a gesture and 
 [Watch the 14-second grasp demo](media/grasp-demo.mp4) · [Setup](hil_simulation/README.md) · [Experiment report](hil_simulation/HARDWARE.md) · [Wiring and parts](#wiring-and-parts)
 
 ![Simulated cylinder, cube and ball during a successful hold](hil_simulation/results/grasp-recent.png)
+
+## Project history
+
+1. [Original single-channel baseline](baseline/) includes PlatformIO firmware, a serial check, ADC recording, model comparison and the first ESP32 replay. The six-gesture baseline scored 40/60 on held-out blocks.
+2. [Published research](https://github.com/IbrahimXfuego/single-channel-emg-esp32) provides the final ensemble, its firmware and weights.
+3. [Hardware-in-the-loop validation](hil_simulation/) connects the frozen classifier to a simulated hand. The physical InMoov hand is printed. Motor integration and physical grasp testing are next.
 
 ## Research dependency
 
@@ -23,7 +40,6 @@ This application uses my [single-channel EMG research repository](https://github
 |---|---:|---:|---:|
 | Correct final commands | 41/50 | 45/50 | 86/100 |
 | Correct poses reached | 40/50 | 42/50 | 82/100 |
-| Four-gesture subset, correct commands | 37/40 | 40/40 | 77/80 |
 | Board decisions matching Python | 5,341 | 5,407 | 10,748 of 10,748 |
 
 Median board computation took **9.68 ms** and the median successful round trip took **27.65 ms**. Seven transfers required retries. The four-gesture analysis excluded Thumbs-up prompts after inspection. The classifier still produced all five classes. These are single-participant replay measurements on reused recordings.

@@ -34,3 +34,7 @@ __pycache__/
 /tools/
 /platformio.ini
 /requirements*.txt
+
+!/baseline/firmware/
+!/baseline/tools/
+!/baseline/requirements*.txt

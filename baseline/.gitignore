@@ -1,0 +1,7 @@
+/.venv/
+/.pio/
+/.platformio/
+__pycache__/
+/data/
+/models/
+/build/

@@ -12,7 +12,7 @@ This extension accepts archived V3 samples in place of a sensor. The board retur
 
 Use the frozen [v1.0.0 study release](https://github.com/IbrahimXfuego/single-channel-emg-esp32/releases/tag/v1.0.0) from Mohammed Ibrahim, [original preprint](https://doi.org/10.5281/zenodo.25649539). No training or writes to the research dependency occur. Place esp32-vote600-inference-v1.zip in the parent repository root or use --model PATH. Only the model ZIP is required from GitHub for software mode. The study's private CSVs are not included. For other data see the CSV contract below.
 
-From the emg-robotic-hand root on Windows x64 with CPython 3.12 and the Microsoft Visual C++ 2015–2022 x64 runtime:
+From the emg-controlled-robotic-hand root on Windows x64 with CPython 3.12 and the Microsoft Visual C++ 2015–2022 x64 runtime:
 
 ~~~powershell
 Set-Location hil_simulation
