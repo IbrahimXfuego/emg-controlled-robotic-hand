@@ -38,3 +38,5 @@ __pycache__/
 !/baseline/firmware/
 !/baseline/tools/
 !/baseline/requirements*.txt
+
+!/BOM.csv

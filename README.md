@@ -15,7 +15,7 @@
 
 I built this project to find out what happens between recognizing a gesture and actually moving a hand. A physical ESP32-S3 classifies recorded muscle signals. The host translates those predictions into joint targets for an original 15-joint PyBullet hand.
 
-[Watch the 14-second grasp demo](media/grasp-demo.mp4) · [Setup](hil_simulation/README.md) · [Experiment report](hil_simulation/HARDWARE.md) · [Wiring and parts](#wiring-and-parts)
+[Watch the 14-second grasp demo](media/grasp-demo.mp4) · [Setup](hil_simulation/README.md) · [Experiment report](hil_simulation/HARDWARE.md) · [Bill of materials](BOM.md) · [Wiring](#wiring-and-parts)
 
 ![Simulated cylinder, cube and ball during a successful hold](hil_simulation/results/grasp-recent.png)
 
@@ -53,6 +53,10 @@ The simulation reused 20 pairs of logged commands across three shapes. It comple
 ![Failed acquisition with the older reversed commands](hil_simulation/results/grasp-older.png)
 
 ## Wiring and parts
+
+**[Full bill of materials](BOM.md)** · [Download parts and quantities (CSV)](https://raw.githubusercontent.com/IbrahimXfuego/emg-controlled-robotic-hand/main/BOM.csv)
+
+For HIL replay you need only one ESP32-S3, one USB-C data cable and one laptop. The remaining components cover the earlier acquisition circuit and the physical hand.
 
 ![USB-only HIL and separate single-channel V3 bench schematic](media/connections.svg)
 
